@@ -23,6 +23,6 @@ PRODUCT_MODEL := moto g84 5G
 PRODUCT_GMS_CLIENTID_BASE := android-motorola
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="bangkk_g-user 15 V1TCS35H.88-16-9 2edd8c-be328e release-keys MV-301" \
-    BuildFingerprint=motorola/bangkk_g/bangkk:15/V1TCS35H.88-16-9/2edd8c-be328e:user/release-keys \
+    BuildDesc="bangkk_g-user 15 V1TCS35H.88-16-10 925e9-976937 release-keys MV-301" \
+    BuildFingerprint=motorola/bangkk_g/bangkk:15/V1TCS35H.88-16-10/925e9-976937:user/release-keys \
     DeviceProduct=bangkk_g
